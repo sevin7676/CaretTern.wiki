@@ -8,10 +8,10 @@ It's possible to work like this, and for quick directory choices it may even mak
 
 Project files are just JSON, so they're easy to edit. They look roughly like this:
 
-```
+```json
 {
   "folders": [
-    { path: "../../something", "retained": "43j2klfdu9432klfudsia:something" }
+    { "path": "../../something", "retained": "43j2klfdu9432klfudsia:something" }
   ],
   "settings": {
     "indentation": 4
@@ -25,7 +25,7 @@ Second, Caret doesn't yet watch project files. If you change this file to add pr
 
 Finally, if you want to stop using a project file and go back to just regular Caret operation, choose Project > Clear Project from the menu. This will not delete your project file, but it will hide the navigation panel and unset any project-specific settings you were using.
 
-## Additional Cautionary Notes ## 
+## Additional Cautionary Notes
 
 So, one of the frustrating things about the way files are retained on Chrome is that these project files are not strictly portable, because each machine will generate a unique retention ID for your project folders. As a result, it's not a good idea to check your project files into source control, unless you only work on one machine. 
 
