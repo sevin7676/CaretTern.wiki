@@ -4,7 +4,7 @@ Project support in Caret is currently experimental. These instructions will help
 
 To create a project, start by clicking Project > Add Directory, and pick a directory you'd like to show in the left-hand panel. You can now use this to navigate through the file in that directory--clicking a file will open it up in a new tab. If the file is already open, Caret will switch to that tab. You can clear your current directory by choosing Project > Remove All Directories.
 
-It's possible to work like this, and for quick directory choices it may even make a lot of sense. But if you'd like to persist your project, or use custom project settings, you'll need to generate a project file. Choose Project > Generate/Update Project from the menu and decide where to save your file.
+It's possible to work like this, and for quick directory choices it may even make a lot of sense. But if you'd like to persist your project, or use custom project settings, you'll need to generate a project file. Choose Project > Save Project from the menu and decide where to save your file. Once you've created a project file, you can switch between them by choosing Open Project from the same menu.
 
 Project files are just JSON, so they're easy to edit. They look roughly like this:
 
@@ -19,9 +19,9 @@ Project files are just JSON, so they're easy to edit. They look roughly like thi
 }
 ```
 
-If you've used Sublime project files, this should look pretty familiar. The "folders" property tells Caret which directories to open, and anything in "settings" will override your current user preferences, which is helpful when working on projects with different code styles. There are a few things to keep in mind, however. First, the folders property should not be changed manually, because Caret needs the correct file retained ID in order to re-open them on startup. If you want to change the folder, do so through the project menu only.
+If you've used Sublime project files, this should look pretty familiar. The "folders" property tells Caret which directories to open, and anything in "settings" will override your current user preferences, which is helpful when working on projects with different code styles. Please keep in mind that the folders property should not be changed manually, because Caret needs the correct file retained ID in order to re-open them on startup. If you want to change the folder, do so through the project menu only.
 
-Second, Caret doesn't yet watch project files. If you change this file to add project settings, you'll need to tell Caret that the file has changed by using the Project > Open Project menu item. The beta channel of the editor, available from http://thomaswilburn.net/caret, has a special "Edit Project File" menu item and the ability to watch projects for changes, and this will be rolled out to everyone in Caret 1.2.
+You can quickly open the project file through the menu, under Project > Edit Current Project File. Caret will watch any project file opened this way, and reload the changes when you save it, so this is a great way to test out project-specific configuration settings.
 
 Finally, if you want to stop using a project file and go back to just regular Caret operation, choose Project > Clear Project from the menu. This will not delete your project file, but it will hide the navigation panel and unset any project-specific settings you were using.
 
