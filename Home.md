@@ -1,7 +1,7 @@
 Welcome to the Caret wiki! This page is the current "user manual" for Caret, although it's not nearly complete yet.
 
 ## Pages
-* Introduction
+* [Introduction](https://github.com/thomaswilburn/Caret/wiki/Introduction)
 * Working with Tabs
 * Configuration and settings
 * Keyboard Shortcuts
