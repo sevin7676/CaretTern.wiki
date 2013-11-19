@@ -8,3 +8,4 @@ Welcome to the Caret wiki! This page is the current "user manual" for Caret, alt
 * [Projects](https://github.com/thomaswilburn/Caret/wiki/Projects)
 * FAQ
 * Contributing to Caret
+* [Notes on Git/SFTP/Drive support](https://github.com/thomaswilburn/Caret/wiki/Git-SFTP-Drive-support)
