@@ -13,6 +13,7 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 ### Editor commands
 - `ace:command` - Triggers Ace commands through its `execCommand` method. The argument is the Ace command you want to fire. See Ace docs/source for more information.
 - `ace:togglemacro` - Turns Ace's macro recording on or off, and displays its state in the statusbar.
+- `editor:insert` - Calls Ace's `insert()` method with the text specified in the argument.
 - `editor:default-zoom` - Resets the zoom to its default size.
 - `editor:adjust-zoom` - Moves the font size up or down by the number of pixels passed into the argument.
 - `editor:theme` - Change the editor's theme to the value specified by the argument.
@@ -47,6 +48,17 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 - `project:open` - Ask the user for the location of a project file and load it.
 - `project:edit` - Open the current project file in a new tab and watch it for changes.
 - `project:clear` - Unset the current project from memory.
+
+### API/Plugin commands (still in beta)
+- `api:execute` - Looks in the External Commands JSON file and fires off a command matching the ID provided in the argument. See the JSON file for how these commands should be structured. You can use this to send messages to other Chrome apps and extensions, assuming they can accept messages from Caret.
+- Other applications can send messages to Caret's ID with the following format:
+```json
+{
+  command: "commandName",
+  argument: "optional"
+}
+```
+This format should look familiar if you've edited the keys.json or menus.json files at all.
 
 ### Internal commands (module-to-module communication)
 - `settings:change-local` - Notify the settings module that a virtual settings file has been changed and needs to be reloaded from storage.
