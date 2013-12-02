@@ -52,7 +52,7 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 ### API/Plugin commands (still in beta)
 - `api:execute` - Looks in the External Commands JSON file and fires off a command matching the ID provided in the argument. See the JSON file for how these commands should be structured. You can use this to send messages to other Chrome apps and extensions, assuming they can accept messages from Caret.
 - Other applications can send messages to Caret's ID with the following format:
-```json
+```javascript
 {
   command: "commandName",
   argument: "optional"
