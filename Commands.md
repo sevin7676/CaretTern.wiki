@@ -7,6 +7,9 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 - `app:exit` - Close the Caret window
 - `app:about` - Display the "About Caret" dialog.
 - `app:check-for-updates` - query the update server for the latest version. If there is a newer version, Caret will display a notification and prompt you to restart.
+- `status:set` - Display a message in the status bar.
+- `status:clear` - Remove any message in the status bar.
+- `status:toast` - Display a message in the status bar, then remove it automatically. Recommended over `status:set` and `status:clear`, and useful for posting information from plugins.
 - `init:startup` - Internal use only. Fired when Caret starts up, once all settings are loaded for the first time.
 - `init:restart` - Internal use only. Fired when settings files change or are reloaded, so that modules can reinitialize to the new values.
 
