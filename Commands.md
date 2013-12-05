@@ -40,7 +40,7 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 - `session:close-tab` - Close the current tab. Will ask to save if the contents have been modified.
 - `session:change-tab` - Jumps to the last used tab. Not usually called through commands.
 - `session:render` - Internal use only. Used to trigger a re-render of the tab elements.
-- `session:syntax` - Detect the syntax mode for a tab based on its extension.
+- `session:syntax` - Set the current tab's syntax to the mode specified by the argument (do not include the `ace/mode/` prefix).
 
 ### Project commands
 - `project:add-dir` - Open the "Add directory" window.
