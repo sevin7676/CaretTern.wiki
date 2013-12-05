@@ -27,7 +27,7 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 - `sublime:spaces-to-tabs`
 
 ### Session commands (tab management)
-- `session:new-file` - Opens a new empty tab.
+- `session:new-file` - Opens a new tab. If an argument is provided, it will be used as the starting content. If not, it'll be empty.
 - `session:open-file` - Opens a new tab from a file.
 - `session:save-file` - Saves the file. If the file is new, will ask where to save.
 - `session:save-file-as` - Like `session:save-file` but always asks for a destination.
