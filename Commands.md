@@ -38,7 +38,8 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 - `session:open-launch` - Internal use only. Opens files from the Files app.
 - `session:raise-tab` - Bring the tab at the index specified by the argument to the foreground. Will also fire `session:check-file`.
 - `session:close-tab` - Close the current tab. Will ask to save if the contents have been modified.
-- `session:change-tab` - Jumps to the last used tab. Not usually called through commands.
+- `session:change-tab` - Jumps to the last used tab (Sublime's default Ctrl-Tab behavior). Not usually called through commands. If the Ctrl key is held, you can keep stepping back through the tab stack.
+- `session:change-tab-linear` - Moves forward or back by the specified number of tabs (Chrome's Ctrl-Tab behavior).
 - `session:render` - Internal use only. Used to trigger a re-render of the tab elements.
 - `session:syntax` - Set the current tab's syntax to the mode specified by the argument (do not include the `ace/mode/` prefix).
 
