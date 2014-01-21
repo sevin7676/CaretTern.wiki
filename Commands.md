@@ -25,6 +25,7 @@ Commands consist of two parts, the command string and an (optional) argument. Co
 - `sublime:expand-to-matching`
 - `sublime:tabs-to-spaces`
 - `sublime:spaces-to-tabs`
+- `editor:print` - Opens a print dialog for the current tab. Printed documents will use the current editor theme, which may not be what you want if you're trying to save ink.
 
 ### Session commands (tab management)
 - `session:new-file` - Opens a new tab. If an argument is provided, it will be used as the starting content. If not, it'll be empty.
