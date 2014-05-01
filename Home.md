@@ -6,6 +6,5 @@ Welcome to the Caret wiki! This page is the current "user manual" for Caret, alt
 * [Configuration and settings](https://github.com/thomaswilburn/Caret/wiki/Configuration-and-Settings)
 * [Projects](https://github.com/thomaswilburn/Caret/wiki/Projects)
 * [Commands](https://github.com/thomaswilburn/Caret/wiki/Commands)
-* FAQ
-* Contributing to Caret
+* [FAQ](https://github.com/thomaswilburn/Caret/wiki/Frequently-Asked-Questions)
 * [Notes on Git/SFTP/Drive support](https://github.com/thomaswilburn/Caret/wiki/Git-SFTP-Drive-support)
