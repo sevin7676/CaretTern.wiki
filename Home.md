@@ -1,4 +1,7 @@
-Welcome to the Caret wiki! This page is the current "user manual" for Caret, although it's not nearly complete yet.
+Welcome to the CaretTern wiki!
+* If you came to this page from the ChromeApp support tab and have a question, then post a new Issue [here] (https://github.com/sevin7676/Ace.Tern/issues) and include `Caret-T` in the Title.
+
+This page is the current "user manual" for Caret, although it's not nearly complete yet.
 
 ## Pages
 * [Introduction](https://github.com/thomaswilburn/Caret/wiki/Introduction)
